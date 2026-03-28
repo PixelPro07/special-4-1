@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday My Love ❤️</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Floating Hearts Background -->
+    <div class="hearts-container"></div>
+    
+    <!-- Opening Screen -->
+    <section id="opening-screen" class="section active">
+        <div class="content">
+            <h1 class="birthday-title">Happy Birthday My Love ❤️</h1>
+            <button class="surprise-btn" onclick="scrollToSection('message-section')">
+                Tap to Open Your Surprise
+            </button>
+        </div>
+    </section>
+
+    <!-- Personal Message Section -->
+    <section id="message-section" class="section">
+        <div class="content">
+            <h2 class="section-title">A Message For You</h2>
+            <div class="typing-text" id="typing-message">
+                You are the most special person in my life.<br>
+                Your smile makes my day brighter.<br>
+                I'm so lucky to have you.
+            </div>
+        </div>
+    </section>
+
+    <!-- Reasons Why I Love You Section -->
+    <section id="reasons-section" class="section">
+        <div class="content">
+            <h2 class="section-title">Reasons Why I Love You</h2>
+            <div class="reasons-list">
+                <div class="reason-item">Your smile</div>
+                <div class="reason-item">Your kindness</div>
+                <div class="reason-item">Your support</div>
+                <div class="reason-item">Your cute anger</div>
+                <div class="reason-item">Everything about you</div>
+                <div class="reason-item">The way you care</div>
+                <div class="reason-item">Your beautiful heart</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Birthday Wish Section -->
+    <section id="wish-section" class="section">
+        <div class="content">
+            <div class="sparkles-container"></div>
+            <h2 class="wish-text">
+                I wish your day is as beautiful as your heart 💖
+            </h2>
+        </div>
+    </section>
+
+    <!-- Final Surprise Section -->
+    <section id="final-section" class="section">
+        <div class="content">
+            <button class="final-btn" onclick="revealFinalMessage()">
+                One Last Thing For You
+            </button>
+            <div class="final-message" id="final-message">
+                I love you so much. Happy Birthday once again 🎂❤️
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
